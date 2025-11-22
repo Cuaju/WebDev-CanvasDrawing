@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - PaintWeb</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="page">
+        <main role="main" class="content">
+            @RenderBody()
+        </main>
+    </div>
+
+    <script src="~/js/auth.js"></script> @* disponible en todas las paginas *@
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,23 @@
+﻿@page
+@model MyApp.Namespace.DashboardModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<header class="topbar">
+    <h1>Your drawings</h1>
+    <div>
+        <span id="userEmail"></span>
+        <button id="logoutBtn">Logout</button>
+    </div>
+</header>
+
+<main class="dashboard">
+    <button onclick="window.location.href='/Canvas'">New drawing</button>
+    <div id="drawingsList" class="drawings-grid"></div>
+</main>
+
+@section Scripts {
+    <script src="~/js/dashboard.js"></script>
+}

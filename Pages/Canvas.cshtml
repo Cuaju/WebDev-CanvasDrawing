@@ -1,0 +1,43 @@
+﻿@page
+@model MyApp.Namespace.CanvasModel
+@{
+    ViewData["Title"] = "Canvas";
+}
+
+<header class="topbar">
+    <button onclick="window.location.href='/Dashboard'">&larr; Back</button>
+    <input type="text" id="titleInput" placeholder="Drawing title" />
+    <button id="saveBtn">Save</button>
+</header>
+
+<section class="toolbar">
+    <label>Color:
+        <input type="color" id="colorPicker" value="#000000" />
+    </label>
+
+    <label>Brush size:
+        <input type="range" id="brushSize" min="1" max="30" value="5" />
+    </label>
+
+    <select id="toolSelect">
+        <option value="brush">Brush</option>
+        <option value="rect">Rectangle</option>
+        <option value="circle">Circle</option>
+        <option value="triangle">Triangle</option>
+        <option value="star">Star</option>
+    </select>
+
+    <label>Upload image:
+        <input type="file" id="imageUpload" accept="image/*" />
+    </label>
+
+    <button id="clearBtn">Clear</button>
+</section>
+
+<main class="canvas-container">
+    <canvas id="drawingCanvas" width="900" height="600"></canvas>
+</main>
+
+@section Scripts {
+    <script src="~/js/canvas.js"></script>
+}
